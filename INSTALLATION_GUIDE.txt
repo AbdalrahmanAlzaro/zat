@@ -1,0 +1,104 @@
+===========================================
+ZAT MENTAL HEALTH PLATFORM - INSTALLATION GUIDE
+===========================================
+
+STEP 1: SETUP XAMPP
+-------------------
+1. Download and install XAMPP from https://www.apachefriends.org
+2. Start Apache and MySQL from XAMPP Control Panel
+
+STEP 2: EXTRACT PROJECT
+------------------------
+1. Extract this ZIP file to: C:\xampp\htdocs\
+2. You should have: C:\xampp\htdocs\zat\
+
+STEP 3: CREATE DATABASE
+------------------------
+1. Open phpMyAdmin: http://localhost/phpmyadmin
+2. Click "New" to create database
+3. Database name: zat_db
+4. Collation: utf8mb4_unicode_ci
+5. Click "Create"
+6. Import the database.sql file from the project folder
+
+STEP 4: CONFIGURATION
+---------------------
+1. Open config/database.php
+2. Verify database credentials:
+   - DB_HOST: localhost
+   - DB_USER: root
+   - DB_PASS: (leave empty for default XAMPP)
+   - DB_NAME: zat_db
+
+STEP 5: SET PERMISSIONS
+-----------------------
+Make sure these folders are writable:
+- uploads/activities/
+- uploads/assessments/
+- uploads/profiles/
+
+STEP 6: ACCESS THE PLATFORM
+----------------------------
+Open browser and go to: http://localhost/zat
+
+DEFAULT LOGIN CREDENTIALS:
+--------------------------
+Admin:
+  Email: admin@zat.ps
+  Password: admin123
+
+Therapist:
+  Email: sara@zat.ps
+  Password: therapist123
+
+Client:
+  Email: ahmad@example.com
+  Password: client123
+
+IMPORTANT SECURITY NOTES:
+-------------------------
+1. Change all default passwords immediately
+2. Update database credentials in production
+3. Enable HTTPS in production environment
+4. Set proper file upload limits
+5. Configure email settings for notifications
+
+FEATURES INCLUDED:
+------------------
+✓ User Authentication (Login/Register/Logout)
+✓ Role-based Access Control (Client/Therapist/Admin)
+✓ Appointment Booking System
+✓ Online & In-Person Sessions
+✓ Secure Messaging System
+✓ Psychological Assessments (PHQ-9, GAD-7, PSS, CONNERS)
+✓ Focus & Attention Games
+✓ Therapeutic Activities Management
+✓ Case Management Dashboard
+✓ Analytics & Reporting
+✓ Alerts & Notifications System
+✓ Therapist Availability Scheduling
+✓ File Upload System
+✓ Responsive Design (Mobile/Tablet/Desktop)
+
+TECH STACK:
+-----------
+- Frontend: HTML5, CSS3, Bootstrap 5, JavaScript
+- Backend: PHP 7.4+
+- Database: MySQL 5.7+
+- Icons: Font Awesome 6
+
+SUPPORT:
+--------
+For issues or questions, contact: info@zat.ps
+
+PROJECT TEAM:
+-------------
+Haneen Sawalha (202112038)
+Asma'a Dwaikat (202110467)
+Maha Abu Zant (202111934)
+Roba Shoukri (202110993)
+
+Supervisor: Eng. Nagham Hamad
+University: Palestine Technical University (Kadoorie)
+
+===========================================
